@@ -6,6 +6,14 @@
 
 ---
 
+## Core Documentation
+
+- **[Product Overview](./product.md)** — Product vision, features, users, scope, and success metrics
+- **[Technology Stack](./stack.md)** — Dependencies, versions, architecture, startup commands, and verification
+- **[Project Status](./status.md)** — Completed work, known issues, test results, and roadmap
+
+---
+
 ## Quick Reference
 
 ### Critical Rule (Highest Priority)
